@@ -1,10 +1,43 @@
 # Enderman Night
 
-Hostile
-
-Teleporting endermen challenge awareness. Fight beneath a low ceiling and avoid looking at ordinary endermen.
-
-- **Mob archetype** — Enderman
-- **Mini-boss** — Enderman mini-boss
-- **Boss** — Enderman boss
 - **Caller** — Void Pearl · Ender Pearl
+
+## How the night works
+
+Each successful themed spawn adds one Enderman. Both bosses are Endermen. A low ceiling can help against ordinary Endermen.
+
+In the 1.3 Beta preview, rain and storms clear without automatically returning at dawn.
+
+## Duration and spawn times
+
+About **16 min 40 s** at the default **2×** setting in a new world at 20 TPS. The event runs from tick 13,000 to 23,000. Sleep and server settings can change that time.
+
+- **Miniboss** — Void Warper, from **18,000**.
+- **Main boss** — Rift Sovereign, from **20,000**.
+
+These are the first spawn attempts. Bosses must be enabled, event difficulty must be above zero, and there must be an eligible Overworld player and suitable terrain.
+
+With defaults, the first miniboss attempt is at 8 min 20 s and the first main boss attempt at 11 min 40 s after the event begins. Settings and lag can shift these times.
+
+Event difficulty affects mob limits, gear and mutations. The server can adjust it per theme and optionally apply the world's difficulty modifier. The Blood Moon also changes waves as the night advances.
+
+The spawn thresholds and listed loot tables are shared by 1.2 and the 1.3 Beta preview. In 1.3, when longer nights are enabled, the active special night uses the highest applicable setting among base, lunar phase and the event minimum.
+
+## Boss loot
+
+See the campaign guide for journal chances. Relics and templates are rolled separately and depend on the server's reward settings. Item IDs in code identify the exact Minecraft items.
+
+At the default reward levels, relics roll at 5% for minibosses and 10% for main bosses. Templates roll at 1% and 2%, respectively.
+
+### Miniboss
+
+- **Relic** — Warped Slash (`diamond_sword`)
+- **Supplies** — `ender_pearl` (3–5)
+- **Armor trim template** — `eye_armor_trim_smithing_template`
+
+### Main boss
+
+- **Relic** — Void Blade (`diamond_sword`)
+- **Supplies** — `ender_pearl` (6–16)
+- **Armor trim template** — `eye_armor_trim_smithing_template`
+- **Story crystal** — Fragment of Void (35%)

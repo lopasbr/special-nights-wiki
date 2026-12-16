@@ -1,10 +1,41 @@
 # Noite dos Slimes
 
-Hostil
-
-Slimes saltitantes tornam áreas abertas perigosas. Deixe espaço e observe as partes menores quando se dividem.
-
-- **Arquétipo de mob** — Slime / Cubo de magma
-- **Mini-chefe** — Mini-chefe slime grande
-- **Chefe** — Chefe cubo de magma
 - **Convocador** — Núcleo Viscoso · Bola de slime
+
+## Como a noite funciona
+
+Os slimes do tema vêm em três tamanhos. O minichefe é um slime e o chefe principal é um cubo de magma.
+
+## Duração e horários
+
+Cerca de **16 min 40 s** com o multiplicador padrão de **2×** em um mundo novo a 20 TPS. O evento vai do tick 13.000 ao 23.000. Dormir e alterar as configurações do servidor pode mudar esse tempo.
+
+- **Minichefe** — Lodo Primordial, a partir de **18.000**.
+- **Chefe principal** — Soberano Magmático, a partir de **20.000**.
+
+Esses horários marcam as primeiras tentativas. Os chefes precisam estar habilitados, a dificuldade do evento deve estar acima de zero e a geração depende de um jogador elegível no Overworld e de terreno adequado.
+
+No padrão, a primeira tentativa de minichefe ocorre aos 8 min 20 s e a de chefe principal aos 11 min 40 s do começo da noite. Configurações e lag podem alterar esses tempos.
+
+A dificuldade do evento afeta o limite de criaturas, os equipamentos e as mutações. O servidor pode ajustá-la por tema e aplicar um modificador da dificuldade do mundo. A Lua de Sangue também muda de onda conforme a noite avança.
+
+Os horários e as tabelas de drops abaixo valem para a 1.2 e a prévia 1.3 Beta. Na 1.3, com noites longas ligadas, a noite especial usa o maior multiplicador aplicável entre base, fase lunar e mínimo do evento.
+
+## Drops dos chefes
+
+Consulte o guia da campanha para as chances de diário. As relíquias e os moldes têm sorteios separados e dependem do nível de recompensas do servidor. Os IDs em código identificam os itens exatos do Minecraft.
+
+No nível padrão de recompensas, as relíquias têm 5% de chance no minichefe e 10% no chefe principal. Para moldes, as chances são de 1% e 2%, respectivamente.
+
+### Minichefe
+
+- **Relíquia** — Impacto Primordial (`mace`)
+- **Suprimentos** — `slime_ball` (5–10)
+- **Molde de acabamento de armadura** — `tide_armor_trim_smithing_template`
+
+### Chefe principal
+
+- **Relíquia** — Manto Magmático (`diamond_leggings`)
+- **Suprimentos** — `magma_cream` (12–24)
+- **Molde de acabamento de armadura** — `tide_armor_trim_smithing_template`
+- **Cristal da campanha** — Fragmento de Limo (35%)

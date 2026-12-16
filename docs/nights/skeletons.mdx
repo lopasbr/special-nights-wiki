@@ -1,10 +1,41 @@
 # Skeleton Night
 
-Hostile
-
-Ranged pressure makes cover valuable. Break line of sight and use terrain before closing in.
-
-- **Mob archetype** — Skeleton / Stray
-- **Mini-boss** — Stray mini-boss
-- **Boss** — Skeleton boss
 - **Caller** — Resonant Bone · Bone
+
+## How the night works
+
+Themed spawns are 73% skeletons, 25% strays and 2% wither skeletons. Regular skeletons can carry swords or bows.
+
+## Duration and spawn times
+
+About **16 min 40 s** at the default **2×** setting in a new world at 20 TPS. The event runs from tick 13,000 to 23,000. Sleep and server settings can change that time.
+
+- **Miniboss** — Crypt Marksman, from **18,000**.
+- **Main boss** — Bone Archlich, from **20,000**.
+
+These are the first spawn attempts. Bosses must be enabled, event difficulty must be above zero, and there must be an eligible Overworld player and suitable terrain.
+
+With defaults, the first miniboss attempt is at 8 min 20 s and the first main boss attempt at 11 min 40 s after the event begins. Settings and lag can shift these times.
+
+Event difficulty affects mob limits, gear and mutations. The server can adjust it per theme and optionally apply the world's difficulty modifier. The Blood Moon also changes waves as the night advances.
+
+The spawn thresholds and listed loot tables are shared by 1.2 and the 1.3 Beta preview. In 1.3, when longer nights are enabled, the active special night uses the highest applicable setting among base, lunar phase and the event minimum.
+
+## Boss loot
+
+See the campaign guide for journal chances. Relics and templates are rolled separately and depend on the server's reward settings. Item IDs in code identify the exact Minecraft items.
+
+At the default reward levels, relics roll at 5% for minibosses and 10% for main bosses. Templates roll at 1% and 2%, respectively.
+
+### Miniboss
+
+- **Relic** — Last Breath (`bow`)
+- **Supplies** — `bone` (5–10)
+- **Armor trim template** — `coast_armor_trim_smithing_template`
+
+### Main boss
+
+- **Relic** — Bow of the Eternal Crypt (`bow`)
+- **Supplies** — `bone` (12–24)
+- **Armor trim template** — `coast_armor_trim_smithing_template`
+- **Story crystal** — Fragment of Bone (35%)

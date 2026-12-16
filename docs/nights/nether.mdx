@@ -1,10 +1,43 @@
 # Nether Night
 
-Hostile
-
-Nether foes bring melee pressure and fire. Carry fire protection if available and keep a retreat route.
-
-- **Mob archetype** — Piglin Brute / Blaze
-- **Mini-boss** — Piglin Brute mini-boss
-- **Boss** — Nether-themed boss
 - **Caller** — Infernal Ember · Blaze Rod
+
+## How the night works
+
+The event brings zombified piglins, piglins, magma cubes, hoglins, piglin brutes and blazes into the Overworld. Both bosses are piglin brutes.
+
+In the 1.3 Beta preview, rain and storms clear without automatically returning at dawn.
+
+## Duration and spawn times
+
+About **16 min 40 s** at the default **2×** setting in a new world at 20 TPS. The event runs from tick 13,000 to 23,000. Sleep and server settings can change that time.
+
+- **Miniboss** — Ash Executioner, from **18,000**.
+- **Main boss** — Bastion Tyrant, from **20,000**.
+
+These are the first spawn attempts. Bosses must be enabled, event difficulty must be above zero, and there must be an eligible Overworld player and suitable terrain.
+
+With defaults, the first miniboss attempt is at 8 min 20 s and the first main boss attempt at 11 min 40 s after the event begins. Settings and lag can shift these times.
+
+Event difficulty affects mob limits, gear and mutations. The server can adjust it per theme and optionally apply the world's difficulty modifier. The Blood Moon also changes waves as the night advances.
+
+The spawn thresholds and listed loot tables are shared by 1.2 and the 1.3 Beta preview. In 1.3, when longer nights are enabled, the active special night uses the highest applicable setting among base, lunar phase and the event minimum.
+
+## Boss loot
+
+See the campaign guide for journal chances. Relics and templates are rolled separately and depend on the server's reward settings. Item IDs in code identify the exact Minecraft items.
+
+At the default reward levels, relics roll at 5% for minibosses and 10% for main bosses. Templates roll at 1% and 2%, respectively.
+
+### Miniboss
+
+- **Relic** — Judgment of Ashes (`iron_axe`)
+- **Supplies** — `coal` (5–9)
+- **Armor trim template** — `snout_armor_trim_smithing_template`
+
+### Main boss
+
+- **Relic** — Bastion Breaker (`mace`)
+- **Supplies** — `coal` (12–24)
+- **Armor trim template** — `snout_armor_trim_smithing_template`
+- **Story crystal** — Fragment of Ember (35%)
