@@ -8,5 +8,7 @@
   "campaign.mdx": "Build the altar",
   "living-nights.mdx": "Optional Living Nights encounters",
   "language.mdx": "Language and multiplayer",
-  "installation.mdx": "Safe installation"
+  "installation.mdx": "Safe installation",
+  "server.mdx": "Server setup",
+  "version-history.mdx": "Version history"
 }
