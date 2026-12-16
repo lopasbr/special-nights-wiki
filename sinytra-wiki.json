@@ -1,0 +1,10 @@
+{
+  "schema": "1",
+  "id": "special-nights",
+  "platforms": {
+    "modrinth": "special-nights"
+  },
+  "owners": [
+    "lopasbr"
+  ]
+}
