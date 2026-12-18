@@ -1,14 +1,19 @@
 {
-  "index.mdx": "Ler os diários",
+  "index.mdx": "Ler os livros",
   "chapter-01.mdx": "I — Mais uma noite",
   "chapter-02.mdx": "II — A pedra",
   "chapter-03.mdx": "III — Sangue na cerca",
   "chapter-04.mdx": "IV — O escuro e os fios",
-  "chapter-05.mdx": "V — Não era uma melhora",
+  "chapter-05.mdx": "V — Perto demais do rio",
   "chapter-06.mdx": "VI — O buraco no quintal",
-  "chapter-07.mdx": "VII — Gente na estrada",
-  "chapter-08.mdx": "VIII — O que eu pedi",
-  "chapter-09.mdx": "IX — Antes de tentar",
-  "chapter-10.mdx": "X — A última anotação",
-  "epilogue.mdx": "Epílogo · XI — O que ficou"
+  "chapter-07.mdx": "VII — Pela estrada",
+  "chapter-08.mdx": "VIII — A volta",
+  "chapter-09.mdx": "IX — O altar",
+  "chapter-10.mdx": "X — Antes de voltar",
+  "epilogue.mdx": "Epílogo · XI — A página seguinte",
+  "memory-house.mdx": "Caderno perdido — A casa",
+  "memory-ledger.mdx": "Caderno do armazém",
+  "memory-descent.mdx": "Para quem descer",
+  "memory-letters.mdx": "Cartas para Nara",
+  "memory-porch.mdx": "O que dá para ver da varanda"
 }

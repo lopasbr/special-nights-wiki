@@ -1,14 +1,19 @@
 {
-  "index.mdx": "Read the journals",
+  "index.mdx": "Read the books",
   "chapter-01.mdx": "I — One More Night",
   "chapter-02.mdx": "II — The Stone",
-  "chapter-03.mdx": "III — Blood on the Fence",
-  "chapter-04.mdx": "IV — Darkness and Threads",
-  "chapter-05.mdx": "V — No Improvement",
+  "chapter-03.mdx": "III — Blood at the Fence",
+  "chapter-04.mdx": "IV — Darkness and Webs",
+  "chapter-05.mdx": "V — Too Close to the River",
   "chapter-06.mdx": "VI — The Hole in the Yard",
-  "chapter-07.mdx": "VII — Lights on the Road",
-  "chapter-08.mdx": "VIII — What I Asked For",
-  "chapter-09.mdx": "IX — Before Trying",
-  "chapter-10.mdx": "X — The Last Entry",
-  "epilogue.mdx": "Epilogue · XI — What Remained"
+  "chapter-07.mdx": "VII — Along the Road",
+  "chapter-08.mdx": "VIII — Going Back",
+  "chapter-09.mdx": "IX — The Altar",
+  "chapter-10.mdx": "X — Before I Go Back",
+  "epilogue.mdx": "Epilogue · XI — The Next Page",
+  "memory-house.mdx": "Lost Notebook — The House",
+  "memory-ledger.mdx": "Storehouse Ledger",
+  "memory-descent.mdx": "For Anyone Going Down",
+  "memory-letters.mdx": "Letters to Nara",
+  "memory-porch.mdx": "What I Can See from the Porch"
 }
